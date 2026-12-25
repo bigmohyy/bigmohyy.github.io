@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Mostafa Mohie Aldein</title>
+<meta name="claude:search" content="The about page of a dark developer portfolio: a bold headline, a short story about backend engineering with AI on top and technology consulting, a terminal window printing a JSON profile, and large key figures.">
+<meta name="description" content="Mostafa Mohie Aldein, backend and AI engineer: about.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="about">
+<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+<div class="grid-bg" aria-hidden="true"></div>
+<nav aria-label="Main">
+  <a class="logo" href="index.html">MM<b>.</b></a>
+  <div class="lk"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div>
+  <a class="btn main cv" href="cv.pdf" target="_blank" rel="noopener">CV</a>
+  <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav>
+<main>
+<section class="about band">
+  <div class="wrap phead">
+    <p class="kick">about</p>
+    <h1>Correct first.<br>Then fast.</h1>
+    <p class="lead">I care most about the parts of software that have to be right.</p>
+  </div>
+  <div class="wrap two">
+    <div>
+      <h2>Two worlds: tech and consulting.</h2>
+      <p class="t">I'm a <b>backend engineer who builds AI on top of solid foundations</b>. I graduated in Computer Engineering from Cairo University in 2025, with grade Very Good.</p>
+      <p class="t">On the <b>tech side</b>, I design backends that stay correct under heavy traffic: clean APIs, consistent data, and services that keep working when something fails. On top of that, I add <b>AI</b>: agents, retrieval and models that turn a solid backend into a smarter product.</p>
+      <p class="t">On the <b>consulting side</b>, I've worked as a <b>technology consultant</b>, including writing application-security controls for a national framework. That work is exactly why my backends are secure from the first commit: <b>Ticketsmaster has argon2id password hashing, CSRF checks and login lockouts</b> because I've written the controls that require them.</p>
+      <p class="t">So the two worlds aren't two careers. Consulting taught me what a system must guarantee; engineering is how I build it.</p>
+    </div>
+    <div class="term" aria-label="Terminal showing a JSON profile">
+      <div class="bar"><i></i><i></i><i></i><span>~ zsh</span></div>
+      <pre><span class="p">$</span> curl -s localhost:8080/v1/me | jq
+{
+  <span class="k">"name"</span>: <span class="s">"Mostafa Mohie Aldein"</span>,
+  <span class="k">"role"</span>: <span class="s">"Backend &amp; AI Engineer"</span>,
+  <span class="k">"location"</span>: <span class="s">"Giza, Egypt"</span>,
+  <span class="k">"education"</span>: <span class="s">"Computer Eng., Cairo University"</span>,
+  <span class="k">"background"</span>: [<span class="s">"backend"</span>, <span class="s">"AI"</span>, <span class="s">"consulting"</span>],
+  <span class="k">"focus"</span>: <span class="s">"backend + AI built on top"</span>,
+  <span class="k">"open_to"</span>: <span class="s">"software &amp; AI roles"</span>
+}</pre>
+    </div>
+  </div>
+  <div class="wrap nums">
+    <div class="num"><strong>930<em>+</em></strong><span>tests in Ticketsmaster, my Ticketmaster clone project</span></div>
+    <div class="num"><strong>Top <em>25</em></strong><span>of ~500 teams at Digitopia, reaching the round before the final with NileVest</span></div>
+    <div class="num"><strong>200<em>+</em></strong><span>LeetCode problems solved in C++</span></div>
+    <div class="num"><strong>Top <em>30%</em></strong><span>of teams in Phase 1 of the Barça × Metrica hackathon</span></div>
+  </div>
+  <div class="wrap worlds">
+    <div class="world"><small>the foundation</small><h3>Backend engineering</h3><p>APIs, data modeling, concurrency, caching and failure handling, with every design decision written down.</p></div>
+    <div class="world"><small>built on top</small><h3>AI engineering</h3><p>Agents, RAG pipelines and NLP models, connected to real backends and real users.</p></div>
+    <div class="world"><small>why it matters</small><h3>Technology consulting</h3><p>Writing security controls and maturity levels for clients, which is why security and compliance are designed into my backends, not bolted on.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <span>© <span class="yr">2026</span> Mostafa Mohie Aldein</span>
+  <div><a href="https://github.com/bigmohyy" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mostafamohyy" target="_blank" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/mostafamohyy" target="_blank" rel="noopener">LeetCode</a><a href="contact.html">Contact</a></div>
+</footer>
+<script src="main.js"></script>
+
+</body>
+</html>

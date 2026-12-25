@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Mostafa Mohie Aldein</title>
+<meta name="claude:search" content="The projects page of a dark developer portfolio: a featured booking-backend project, illustrated project cards with filters, and a list of smaller projects with each person&#x27;s part stated.">
+<meta name="description" content="Mostafa Mohie Aldein, backend and AI engineer: projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="projects">
+<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+<div class="grid-bg" aria-hidden="true"></div>
+<nav aria-label="Main">
+  <a class="logo" href="index.html">MM<b>.</b></a>
+  <div class="lk"><a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="projects.html" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div>
+  <a class="btn main cv" href="cv.pdf" target="_blank" rel="noopener">CV</a>
+  <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav>
+<main>
+<section class="band">
+  <div class="wrap phead">
+    <p class="kick">projects</p>
+    <h1>Things I've built.</h1>
+    <p class="lead">Solo work and team projects. On team projects, each card says exactly which part was mine.</p>
+  </div>
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="backend" aria-pressed="false">Backend</button>
+      <button type="button" data-f="ai" aria-pressed="false">AI &amp; ML</button>
+      <button type="button" data-f="other" aria-pressed="false">Systems, security &amp; mobile</button>
+    </div>
+    <article class="feat" id="ticketsmaster" data-cat="backend">
+      <div class="art" data-art="seats" role="img" aria-label="Two fans try to book the same seat: one gets 201 Created, the other 409"></div>
+      <div class="body">
+        <span class="chip" style="align-self:flex-start">featured · solo · in progress</span>
+        <h3>Ticketsmaster</h3>
+        <p>A Ticketmaster-style booking backend in Go: an API server, a background worker, PostgreSQL as the source of truth, and two Redis servers set up for different failure needs.</p>
+        <ul class="pts">
+          <li><b>No seat sold twice:</b> one conditional update claims seats, with rows locked in a fixed order.</li>
+          <li><b>Payments that can't charge twice:</b> a signed webhook turns a hold into an order in one transaction.</li>
+          <li><b>Survives Redis outages:</b> a circuit breaker falls back to PostgreSQL and in-memory limits.</li>
+          <li><b>Secure accounts:</b> argon2id, signed sessions, CSRF checks and login lockouts.</li>
+        </ul>
+        <div class="tags" style="margin-bottom:22px"><span class="chip">Go</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Docker</span><span class="chip">sqlc</span></div>
+        <a class="btn main" style="align-self:flex-start;margin-top:auto" href="https://github.com/bigmohyy/ticketsmaster-clone" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+    </article>
+    <div class="cards"><a class="card" id="nilevest" data-cat="ai" href="https://github.com/fouda19/Investment_agent_app" target="_blank" rel="noopener"><div class="art" data-art="nilevest" role="img" aria-label="Illustration for NileVest"></div><div class="in"><p class="meta">hackathon · team</p><h3>NileVest</h3><span class="badge">Digitopia: top 25 of ~500 teams</span><p>AI investment advisor for the Egyptian Exchange: LangGraph planner and stock-analyzer agents, RAG over investing books, served through FastAPI to a React Native app.</p><p class="mine"><span>My part:</span> the agents, the RAG pipeline and the API</p></div></a><a class="card" id="pharaoh" data-cat="ai" href="https://github.com/bigmohyy/pharaoh-qa" target="_blank" rel="noopener"><div class="art" data-art="pharaoh" role="img" aria-label="Illustration for Pharaoh QA"></div><div class="in"><p class="meta">graduation project · team</p><h3>Pharaoh QA</h3><p>Question answering over historical texts: span-based NER fusing DistilBERT, FastText and gazetteer features, BM25 + FAISS retrieval, and T5 answers.</p><p class="mine"><span>My part:</span> the NER models and the QA chatbot</p></div></a><a class="card" id="pitch" data-cat="ai" href="https://github.com/MohamedBadr-14/more-than-a-hack-2027" target="_blank" rel="noopener"><div class="art" data-art="pitch" role="img" aria-label="Illustration for More than a Hack 2027"></div><div class="in"><p class="meta">hackathon · Barça × Metrica</p><h3>More than a Hack 2027</h3><span class="badge">Top 30% of teams in Phase 1</span><p>For every frame of a LaLiga match, decide which team has the ball, telling real receptions apart from deflections and duels.</p><p class="mine"><span>My part:</span> the frame-by-frame possession model</p></div></a><a class="card" id="ehgez" data-cat="backend" href="https://github.com/AKhaled22/Consultation-Project/tree/development" target="_blank" rel="noopener"><div class="art" data-art="ehgez" role="img" aria-label="Illustration for Ehgez"></div><div class="in"><p class="meta">web app · team</p><h3>Ehgez</h3><p>Ticket reservation for Egyptian Premier League matches, with admin, manager, fan and guest roles. Node.js and MongoDB behind a React front end.</p><p class="mine"><span>My part:</span> the admin API and the admin dashboard</p></div></a><a class="card" id="gdocs" data-cat="backend" href="https://github.com/fouda19/Googledocx" target="_blank" rel="noopener"><div class="art" data-art="gdocs" role="img" aria-label="Illustration for Google Docs Clone"></div><div class="in"><p class="meta">web app · team</p><h3>Google Docs Clone</h3><p>A real-time collaborative editor: several people edit the same document at once, kept in sync over WebSockets. Java and Spring Boot behind a React front end.</p><p class="mine"><span>My part:</span> the login and sign-up flow</p></div></a><a class="card" id="ehgezly" data-cat="backend" href="https://github.com/youssefsaher26/Ehgezly" target="_blank" rel="noopener"><div class="art" data-art="ehgezly" role="img" aria-label="Illustration for Ehgezly"></div><div class="in"><p class="meta">desktop app · team</p><h3>Ehgezly</h3><p>Book sports courts, trainers and tournaments, with admin, manager, trainer and player roles, reports and stored procedures on SQL Server.</p><p class="mine"><span>My part:</span> the whole app</p></div></a><a class="card" id="ransom" data-cat="other" href="https://github.com/MohamedSobh032/Crypto-Ransomware-Antimalware" target="_blank" rel="noopener"><div class="art" data-art="ransom" role="img" aria-label="Illustration for Ransomware Detection"></div><div class="in"><p class="meta">security · team</p><h3>Ransomware Detection</h3><span class="badge">93% on the test set</span><p>ML antimalware that pulls entropy, API-call and structure features from executables and classifies them with an ensemble model.</p><p class="mine"><span>My part:</span> the detection module</p></div></a><a class="card" id="reddit" data-cat="other" href="https://github.com/a0uda/Reddit-CP" target="_blank" rel="noopener"><div class="art" data-art="reddit" role="img" aria-label="Illustration for Reddit Clone"></div><div class="in"><p class="meta">mobile · team</p><h3>Reddit Clone</h3><p>A cross-platform Reddit replica in Flutter, working against the backend team’s real REST API, with unit tests.</p><p class="mine"><span>My part:</span> community pages, community creation and all moderator tools</p></div></a><a class="card" id="os" data-cat="other" href="https://github.com/mohamed-ayman-28/OSProject" target="_blank" rel="noopener"><div class="art" data-art="os" role="img" aria-label="Illustration for OS Scheduler"></div><div class="in"><p class="meta">systems · team</p><h3>OS Scheduler</h3><p>A process scheduler simulation in C on Linux, with a process generator, IPC between processes and a simulated clock.</p><p class="mine"><span>My part:</span> the SJF, HPF and Round Robin schedulers</p></div></a></div>
+    <div style="height:clamp(56px,8vw,100px)"></div>
+  </div>
+</section>
+</main>
+<footer>
+  <span>© <span class="yr">2026</span> Mostafa Mohie Aldein</span>
+  <div><a href="https://github.com/bigmohyy" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mostafamohyy" target="_blank" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/mostafamohyy" target="_blank" rel="noopener">LeetCode</a><a href="contact.html">Contact</a></div>
+</footer>
+<script src="main.js"></script>
+
+</body>
+</html>
